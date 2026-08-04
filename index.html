@@ -61,7 +61,6 @@ color:white;
 text-decoration:none;
 font-size:13px;
 margin-left:12px;
-transition:.3s;
 }
 
 nav a:hover{
@@ -303,7 +302,9 @@ display:grid;
 gap:14px;
 }
 
-input,select,textarea{
+input,
+select,
+textarea{
 width:100%;
 padding:14px;
 border-radius:10px;
@@ -815,9 +816,8 @@ Décrivez-nous votre projet et nous vous répondrons.
 <div class="form-box">
 
 <form
-action="mailto:lasdine14@gmail.com"
-method="post"
-enctype="text/plain">
+action="https://formspree.io/f/mdennywv"
+method="POST">
 
 <label>
 Nom
@@ -837,6 +837,16 @@ Téléphone / WhatsApp
 type="tel"
 name="telephone"
 placeholder="Votre numéro"
+required>
+
+<label>
+E-mail
+</label>
+
+<input
+type="email"
+name="email"
+placeholder="Votre adresse e-mail"
 required>
 
 <label>
@@ -1035,4 +1045,4 @@ aria-label="WhatsApp">
 </a>
 
 </body>
-</html>
+  </html>
