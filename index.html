@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lasdine Digital | Création de sites web</title>
+
+<meta name="description" content="Lasdine Digital crée des sites web modernes, rapides et adaptés aux entreprises, restaurants, commerces et indépendants.">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--gold:#d4af37;
+--gold2:#f0d477;
+--dark:#080808;
+--card:#141414;
+--card2:#1b1b1b;
+--white:#fff;
+--muted:#aaa;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:var(--dark);
+color:var(--white);
+line-height:1.6;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+padding:15px 20px;
+background:rgba(8,8,8,.92);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(212,175,55,.18);
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+color:var(--gold);
+letter-spacing:1px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:13px;
+margin-left:12px;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+padding:120px 20px 70px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
+radial-gradient(circle at top,#2b230c,#080808 55%);
+}
+
+.hero-content{
+max-width:850px;
+}
+
+.badge{
+display:inline-block;
+padding:7px 14px;
+border:1px solid rgba(212,175,55,.5);
+border-radius:30px;
+color:var(--gold2);
+font-size:12px;
+margin-bottom:18px;
+}
+
+.hero h1{
+font-size:clamp(40px,10vw,76px);
+line-height:1.05;
+margin-bottom:20px;
+}
+
+.hero h1 span{
+color:var(--gold);
+}
+
+.hero p{
+max-width:650px;
+margin:auto;
+color:#ccc;
+font-size:17px;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+padding:13px 22px;
+margin:5px;
+border-radius:30px;
+background:var(--gold);
+color:#111;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.btn-outline{
+background:transparent;
+border:1px solid var(--gold);
+color:white;
+}
+
+/* GENERAL */
+
+section{
+max-width:1100px;
+margin:auto;
+padding:85px 20px;
+}
+
+.title{
+text-align:center;
+margin-bottom:45px;
+}
+
+.title span{
+color:var(--gold);
+font-size:12px;
+letter-spacing:3px;
+text-transform:uppercase;
+}
+
+.title h2{
+font-size:34px;
+margin-top:8px;
+}
+
+.title p{
+color:var(--muted);
+margin-top:8px;
+}
+
+/* SERVICES */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--card);
+padding:28px 22px;
+border-radius:18px;
+border:1px solid #272727;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+border-color:var(--gold);
+}
+
+.icon{
+font-size:35px;
+margin-bottom:12px;
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:8px;
+}
+
+.card p{
+color:var(--muted);
+font-size:14px;
+}
+
+/* PROJECT */
+
+.project{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+align-items:center;
+background:var(--card);
+border:1px solid #292929;
+border-radius:22px;
+padding:20px;
+}
+
+.project-image{
+height:280px;
+border-radius:15px;
+
+background:
+linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.5)),
+url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85")
+center/cover;
+}
+
+.project h3{
+font-size:28px;
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.project p{
+color:var(--muted);
+margin-bottom:15px;
+}
+
+/* PRICING */
+
+.price-card{
+text-align:center;
+}
+
+.price-card h3{
+font-size:22px;
+}
+
+.price{
+font-size:30px;
+color:var(--gold);
+font-weight:bold;
+margin:15px 0;
+}
+
+.price-card ul{
+list-style:none;
+color:var(--muted);
+text-align:left;
+margin:20px 0;
+}
+
+.price-card li{
+padding:7px 0;
+border-bottom:1px solid #252525;
+}
+
+/* PROCESS */
+
+.step{
+text-align:center;
+}
+
+.number{
+width:45px;
+height:45px;
+border-radius:50%;
+border:1px solid var(--gold);
+display:flex;
+align-items:center;
+justify-content:center;
+margin:0 auto 15px;
+color:var(--gold);
+font-weight:bold;
+}
+
+/* TESTIMONIAL */
+
+.notice{
+background:linear-gradient(
+135deg,
+rgba(212,175,55,.12),
+rgba(255,255,255,.02)
+);
+border:1px solid rgba(212,175,55,.2);
+padding:30px;
+border-radius:20px;
+text-align:center;
+color:#ccc;
+}
+
+/* FORMS */
+
+.form-box{
+max-width:700px;
+margin:auto;
+background:var(--card);
+padding:25px;
+border-radius:20px;
+border:1px solid #292929;
+}
+
+form{
+display:grid;
+gap:14px;
+}
+
+input,select,textarea{
+width:100%;
+padding:14px;
+border-radius:10px;
+border:1px solid #333;
+background:#0d0d0d;
+color:white;
+font-family:inherit;
+outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border-color:var(--gold);
+}
+
+textarea{
+min-height:140px;
+resize:vertical;
+}
+
+label{
+font-size:13px;
+color:#ccc;
+}
+
+/* FAQ */
+
+details{
+background:var(--card);
+margin-bottom:10px;
+padding:18px;
+border-radius:12px;
+border:1px solid #292929;
+}
+
+summary{
+cursor:pointer;
+font-weight:bold;
+color:var(--gold);
+}
+
+/* PAYMENT */
+
+.payment{
+text-align:center;
+background:var(--card);
+padding:35px 20px;
+border-radius:20px;
+border:1px solid #292929;
+}
+
+.payment p{
+color:var(--muted);
+max-width:650px;
+margin:10px auto 20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact-buttons{
+margin-top:20px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:18px;
+bottom:18px;
+width:58px;
+height:58px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-size:27px;
+z-index:999;
+box-shadow:0 5px 25px rgba(0,0,0,.4);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:35px 20px;
+background:#050505;
+color:#777;
+font-size:13px;
+}
+
+footer strong{
+color:var(--gold);
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+header{
+padding:13px 10px;
+}
+
+.logo{
+font-size:16px;
+}
+
+nav a{
+font-size:10px;
+margin-left:6px;
+}
+
+section{
+padding:70px 15px;
+}
+
+.project{
+grid-template-columns:1fr;
+}
+
+.project-image{
+height:220px;
+}
+
+.hero p{
+font-size:15px;
+}
+
+.title h2{
+font-size:29px;
+}
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+LASDINE DIGITAL
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#projets">Projets</a>
+<a href="#tarifs">Tarifs</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="badge">
+CRÉATION WEB • CONGO & INTERNATIONAL
+</div>
+
+<h1>
+Votre activité mérite
+<span>un vrai site web.</span>
+</h1>
+
+<p>
+Nous créons des sites modernes, rapides et adaptés
+aux téléphones pour restaurants, entreprises,
+commerces, associations et indépendants.
+</p>
+
+<div class="buttons">
+
+<a href="#devis" class="btn">
+Demander un devis
+</a>
+
+<a href="#projets" class="btn btn-outline">
+Voir nos réalisations
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="title">
+
+<span>Nos services</span>
+
+<h2>Ce que nous pouvons créer</h2>
+
+<p>
+Une présence professionnelle sur Internet,
+adaptée à votre activité.
+</p>
+
+</div>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<div class="icon">🌐</div>
+
+<h3>Site vitrine</h3>
+
+<p>
+Présentez votre entreprise, vos services,
+vos horaires et vos coordonnées.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🍽️</div>
+
+<h3>Site restaurant</h3>
+
+<p>
+Menu, galerie, localisation et contact
+direct avec vos clients.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🛍️</div>
+
+<h3>Site commerce</h3>
+
+<p>
+Présentez vos produits et facilitez
+la prise de contact.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">💼</div>
+
+<h3>Site professionnel</h3>
+
+<p>
+Une vitrine moderne pour indépendants,
+professionnels et petites entreprises.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJETS -->
+
+<section id="projets">
+
+<div class="title">
+
+<span>Portfolio</span>
+
+<h2>Nos réalisations</h2>
+
+<p>
+Découvrez quelques exemples de notre travail.
+</p>
+
+</div>
+
+
+<div class="project">
+
+<div class="project-image"></div>
+
+<div>
+
+<h3>La Table d'Or</h3>
+
+<p>
+Site vitrine moderne conçu comme modèle
+pour un restaurant : menu, galerie,
+informations et contact WhatsApp.
+</p>
+
+<a
+href="https://lasdine14.github.io/la-table-dor/"
+target="_blank"
+class="btn">
+
+Voir le projet
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TARIFS -->
+
+<section id="tarifs">
+
+<div class="title">
+
+<span>Nos formules</span>
+
+<h2>Des solutions adaptées</h2>
+
+<p>
+Chaque projet peut être personnalisé selon vos besoins.
+</p>
+
+</div>
+
+
+<div class="grid">
+
+
+<div class="card price-card">
+
+<h3>Essentiel</h3>
+
+<div class="price">
+Sur devis
+</div>
+
+<ul>
+
+<li>✓ Site vitrine</li>
+
+<li>✓ Design mobile</li>
+
+<li>✓ Présentation des services</li>
+
+<li>✓ Contact</li>
+
+</ul>
+
+<a href="#devis" class="btn">
+Demander
+</a>
+
+</div>
+
+
+<div class="card price-card">
+
+<h3>Professionnel</h3>
+
+<div class="price">
+Sur devis
+</div>
+
+<ul>
+
+<li>✓ Design personnalisé</li>
+
+<li>✓ Plusieurs sections</li>
+
+<li>✓ Galerie</li>
+
+<li>✓ WhatsApp</li>
+
+<li>✓ Mise en ligne</li>
+
+</ul>
+
+<a href="#devis" class="btn">
+Demander
+</a>
+
+</div>
+
+
+<div class="card price-card">
+
+<h3>Premium</h3>
+
+<div class="price">
+Sur devis
+</div>
+
+<ul>
+
+<li>✓ Site personnalisé</li>
+
+<li>✓ Fonctionnalités avancées</li>
+
+<li>✓ Formulaire</li>
+
+<li>✓ Optimisation mobile</li>
+
+<li>✓ Accompagnement</li>
+
+</ul>
+
+<a href="#devis" class="btn">
+Demander
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROCESS -->
+
+<section>
+
+<div class="title">
+
+<span>Notre méthode</span>
+
+<h2>Comment ça fonctionne ?</h2>
+
+</div>
+
+
+<div class="grid">
+
+
+<div class="card step">
+
+<div class="number">1</div>
+
+<h3>Vous nous contactez</h3>
+
+<p>
+Vous expliquez votre activité et votre besoin.
+</p>
+
+</div>
+
+
+<div class="card step">
+
+<div class="number">2</div>
+
+<h3>Nous préparons le projet</h3>
+
+<p>
+Nous définissons ensemble le contenu
+et le style du site.
+</p>
+
+</div>
+
+
+<div class="card step">
+
+<div class="number">3</div>
+
+<h3>Nous créons</h3>
+
+<p>
+Nous construisons votre site et vous
+présentons le résultat.
+</p>
+
+</div>
+
+
+<div class="card step">
+
+<div class="number">4</div>
+
+<h3>Mise en ligne</h3>
+
+<p>
+Votre site est publié et accessible
+à vos clients.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- AVIS -->
+
+<section>
+
+<div class="title">
+
+<span>Votre opinion</span>
+
+<h2>Avis clients</h2>
+
+</div>
+
+
+<div class="notice">
+
+<p>
+⭐ Les premiers avis de nos clients seront
+publiés ici après leurs projets.
+</p>
+
+<p>
+Nous privilégions les témoignages réels
+et vérifiables.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- DEVIS -->
+
+<section id="devis">
+
+<div class="title">
+
+<span>Votre projet</span>
+
+<h2>Demander un devis</h2>
+
+<p>
+Décrivez-nous votre projet et nous vous répondrons.
+</p>
+
+</div>
+
+
+<div class="form-box">
+
+<form
+action="mailto:lasdine.digital@example.com"
+method="post"
+enctype="text/plain">
+
+<label>
+Nom
+</label>
+
+<input
+type="text"
+name="nom"
+placeholder="Votre nom"
+required>
+
+
+<label>
+Téléphone / WhatsApp
+</label>
+
+<input
+type="tel"
+name="telephone"
+placeholder="Votre numéro"
+required>
+
+
+<label>
+Type de projet
+</label>
+
+<select name="projet">
+
+<option>Site vitrine</option>
+<option>Site restaurant</option>
+<option>Site commerce</option>
+<option>Site professionnel</option>
+<option>Autre</option>
+
+</select>
+
+
+<label>
+Votre message
+</label>
+
+<textarea
+name="message"
+placeholder="Décrivez votre projet..."
+required>
+</textarea>
+
+
+<button
+type="submit"
+class="btn">
+
+Envoyer ma demande
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- PAIEMENT -->
+
+<section>
+
+<div class="title">
+
+<span>Paiement</span>
+
+<h2>Clients au Congo et à l'étranger</h2>
+
+</div>
+
+
+<div class="payment">
+
+<p>
+Nous pouvons travailler à distance avec des clients
+situés au Congo ou dans d'autres pays.
+</p>
+
+<p>
+Les modalités de paiement sont définies avec le client
+avant le début du projet.
+</p>
+
+<a href="#contact" class="btn">
+Demander les modalités
+</a>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section>
+
+<div class="title">
+
+<span>FAQ</span>
+
+<h2>Questions fréquentes</h2>
+
+</div>
+
+
+<details>
+
+<summary>
+Pourquoi avoir un site web ?
+</summary>
+
+<p>
+Un site permet de présenter votre activité,
+vos services et vos coordonnées à vos clients
+24h/24.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Travaillez-vous avec des clients à distance ?
+</summary>
+
+<p>
+Oui. Une grande partie du projet peut être réalisée
+à distance grâce aux échanges en ligne.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Combien coûte un site ?
+</summary>
+
+<p>
+Le prix dépend du type de site et des fonctionnalités
+demandées. Contactez-nous pour obtenir un devis adapté.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Puis-je demander des modifications ?
+</summary>
+
+<p>
+Oui. Les besoins et les modifications sont définis
+avec le client pendant le projet.
+</p>
+
+</details>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="title">
+
+<span>Contact</span>
+
+<h2>Parlons de votre projet</h2>
+
+<p>
+Une question ou une idée ? Contactez-nous directement.
+</p>
+
+</div>
+
+
+<div class="contact">
+
+<div class="contact-buttons">
+
+<a
+href="https://wa.me/242000000000"
+target="_blank"
+class="btn">
+
+💬 WhatsApp
+
+</a>
+
+
+<a
+href="mailto:lasdine.digital@example.com"
+class="btn btn-outline">
+
+📧 E-mail
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 <strong>Lasdine Digital</strong>
+</p>
+
+<p>
+Création de sites web • Congo & International
+</p>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a
+href="https://wa.me/242000000000"
+target="_blank"
+class="whatsapp"
+aria-label="WhatsApp">
+
+💬
+
+</a>
+
+
+</body>
+  </html>
