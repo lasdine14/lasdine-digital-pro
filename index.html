@@ -6,7 +6,7 @@
 
 <title>Lasdine Digital | Création de sites web</title>
 
-<meta name="description" content="Lasdine Digital crée des sites web modernes, rapides et adaptés aux entreprises, restaurants, commerces et indépendants.">
+<meta name="description" content="Lasdine Digital crée des sites web modernes, rapides et adaptés aux téléphones pour les entreprises, restaurants, commerces et indépendants.">
 
 <style>
 
@@ -22,7 +22,6 @@ scroll-behavior:smooth;
 --gold2:#f0d477;
 --dark:#080808;
 --card:#141414;
---card2:#1b1b1b;
 --white:#fff;
 --muted:#aaa;
 }
@@ -35,8 +34,6 @@ line-height:1.6;
 overflow-x:hidden;
 }
 
-/* HEADER */
-
 header{
 position:fixed;
 top:0;
@@ -44,7 +41,7 @@ left:0;
 width:100%;
 z-index:1000;
 padding:15px 20px;
-background:rgba(8,8,8,.92);
+background:rgba(8,8,8,.94);
 backdrop-filter:blur(12px);
 border-bottom:1px solid rgba(212,175,55,.18);
 display:flex;
@@ -71,8 +68,6 @@ nav a:hover{
 color:var(--gold);
 }
 
-/* HERO */
-
 .hero{
 min-height:100vh;
 padding:120px 20px 70px;
@@ -80,7 +75,6 @@ display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
-
 background:
 linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
 radial-gradient(circle at top,#2b230c,#080808 55%);
@@ -130,6 +124,8 @@ background:var(--gold);
 color:#111;
 font-weight:bold;
 text-decoration:none;
+border:none;
+cursor:pointer;
 transition:.3s;
 }
 
@@ -142,8 +138,6 @@ background:transparent;
 border:1px solid var(--gold);
 color:white;
 }
-
-/* GENERAL */
 
 section{
 max-width:1100px;
@@ -172,8 +166,6 @@ margin-top:8px;
 color:var(--muted);
 margin-top:8px;
 }
-
-/* SERVICES */
 
 .grid{
 display:grid;
@@ -209,8 +201,6 @@ color:var(--muted);
 font-size:14px;
 }
 
-/* PROJECT */
-
 .project{
 display:grid;
 grid-template-columns:1fr 1fr;
@@ -225,7 +215,6 @@ padding:20px;
 .project-image{
 height:280px;
 border-radius:15px;
-
 background:
 linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.5)),
 url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85")
@@ -242,8 +231,6 @@ margin-bottom:10px;
 color:var(--muted);
 margin-bottom:15px;
 }
-
-/* PRICING */
 
 .price-card{
 text-align:center;
@@ -272,8 +259,6 @@ padding:7px 0;
 border-bottom:1px solid #252525;
 }
 
-/* PROCESS */
-
 .step{
 text-align:center;
 }
@@ -291,8 +276,6 @@ color:var(--gold);
 font-weight:bold;
 }
 
-/* TESTIMONIAL */
-
 .notice{
 background:linear-gradient(
 135deg,
@@ -305,8 +288,6 @@ border-radius:20px;
 text-align:center;
 color:#ccc;
 }
-
-/* FORMS */
 
 .form-box{
 max-width:700px;
@@ -349,8 +330,6 @@ font-size:13px;
 color:#ccc;
 }
 
-/* FAQ */
-
 details{
 background:var(--card);
 margin-bottom:10px;
@@ -364,8 +343,6 @@ cursor:pointer;
 font-weight:bold;
 color:var(--gold);
 }
-
-/* PAYMENT */
 
 .payment{
 text-align:center;
@@ -381,8 +358,6 @@ max-width:650px;
 margin:10px auto 20px;
 }
 
-/* CONTACT */
-
 .contact{
 text-align:center;
 }
@@ -390,8 +365,6 @@ text-align:center;
 .contact-buttons{
 margin-top:20px;
 }
-
-/* FLOATING WHATSAPP */
 
 .whatsapp{
 position:fixed;
@@ -410,8 +383,6 @@ z-index:999;
 box-shadow:0 5px 25px rgba(0,0,0,.4);
 }
 
-/* FOOTER */
-
 footer{
 text-align:center;
 padding:35px 20px;
@@ -423,8 +394,6 @@ font-size:13px;
 footer strong{
 color:var(--gold);
 }
-
-/* MOBILE */
 
 @media(max-width:700px){
 
@@ -466,11 +435,7 @@ font-size:29px;
 </style>
 </head>
 
-
 <body>
-
-
-<!-- HEADER -->
 
 <header>
 
@@ -486,9 +451,6 @@ LASDINE DIGITAL
 </nav>
 
 </header>
-
-
-<!-- HERO -->
 
 <section class="hero">
 
@@ -525,9 +487,6 @@ Voir nos réalisations
 
 </section>
 
-
-<!-- SERVICES -->
-
 <section id="services">
 
 <div class="title">
@@ -543,9 +502,7 @@ adaptée à votre activité.
 
 </div>
 
-
 <div class="grid">
-
 
 <div class="card">
 
@@ -560,7 +517,6 @@ vos horaires et vos coordonnées.
 
 </div>
 
-
 <div class="card">
 
 <div class="icon">🍽️</div>
@@ -574,7 +530,6 @@ direct avec vos clients.
 
 </div>
 
-
 <div class="card">
 
 <div class="icon">🛍️</div>
@@ -587,7 +542,6 @@ la prise de contact.
 </p>
 
 </div>
-
 
 <div class="card">
 
@@ -606,9 +560,6 @@ professionnels et petites entreprises.
 
 </section>
 
-
-<!-- PROJETS -->
-
 <section id="projets">
 
 <div class="title">
@@ -622,7 +573,6 @@ Découvrez quelques exemples de notre travail.
 </p>
 
 </div>
-
 
 <div class="project">
 
@@ -653,9 +603,6 @@ Voir le projet
 
 </section>
 
-
-<!-- TARIFS -->
-
 <section id="tarifs">
 
 <div class="title">
@@ -670,9 +617,7 @@ Chaque projet peut être personnalisé selon vos besoins.
 
 </div>
 
-
 <div class="grid">
-
 
 <div class="card price-card">
 
@@ -699,7 +644,6 @@ Demander
 </a>
 
 </div>
-
 
 <div class="card price-card">
 
@@ -728,7 +672,6 @@ Demander
 </a>
 
 </div>
-
 
 <div class="card price-card">
 
@@ -762,9 +705,6 @@ Demander
 
 </section>
 
-
-<!-- PROCESS -->
-
 <section>
 
 <div class="title">
@@ -775,9 +715,7 @@ Demander
 
 </div>
 
-
 <div class="grid">
-
 
 <div class="card step">
 
@@ -790,7 +728,6 @@ Vous expliquez votre activité et votre besoin.
 </p>
 
 </div>
-
 
 <div class="card step">
 
@@ -805,7 +742,6 @@ et le style du site.
 
 </div>
 
-
 <div class="card step">
 
 <div class="number">3</div>
@@ -818,7 +754,6 @@ présentons le résultat.
 </p>
 
 </div>
-
 
 <div class="card step">
 
@@ -837,9 +772,6 @@ Votre site est publié et accessible
 
 </section>
 
-
-<!-- AVIS -->
-
 <section>
 
 <div class="title">
@@ -849,7 +781,6 @@ Votre site est publié et accessible
 <h2>Avis clients</h2>
 
 </div>
-
 
 <div class="notice">
 
@@ -867,9 +798,6 @@ et vérifiables.
 
 </section>
 
-
-<!-- DEVIS -->
-
 <section id="devis">
 
 <div class="title">
@@ -884,11 +812,10 @@ Décrivez-nous votre projet et nous vous répondrons.
 
 </div>
 
-
 <div class="form-box">
 
 <form
-action="mailto:lasdine.digital@example.com"
+action="mailto:lasdine14@gmail.com"
 method="post"
 enctype="text/plain">
 
@@ -902,7 +829,6 @@ name="nom"
 placeholder="Votre nom"
 required>
 
-
 <label>
 Téléphone / WhatsApp
 </label>
@@ -912,7 +838,6 @@ type="tel"
 name="telephone"
 placeholder="Votre numéro"
 required>
-
 
 <label>
 Type de projet
@@ -928,7 +853,6 @@ Type de projet
 
 </select>
 
-
 <label>
 Votre message
 </label>
@@ -936,9 +860,7 @@ Votre message
 <textarea
 name="message"
 placeholder="Décrivez votre projet..."
-required>
-</textarea>
-
+required></textarea>
 
 <button
 type="submit"
@@ -954,9 +876,6 @@ Envoyer ma demande
 
 </section>
 
-
-<!-- PAIEMENT -->
-
 <section>
 
 <div class="title">
@@ -966,7 +885,6 @@ Envoyer ma demande
 <h2>Clients au Congo et à l'étranger</h2>
 
 </div>
-
 
 <div class="payment">
 
@@ -988,9 +906,6 @@ Demander les modalités
 
 </section>
 
-
-<!-- FAQ -->
-
 <section>
 
 <div class="title">
@@ -1000,7 +915,6 @@ Demander les modalités
 <h2>Questions fréquentes</h2>
 
 </div>
-
 
 <details>
 
@@ -1016,7 +930,6 @@ vos services et vos coordonnées à vos clients
 
 </details>
 
-
 <details>
 
 <summary>
@@ -1030,7 +943,6 @@ Oui. Une grande partie du projet peut être réalisée
 
 </details>
 
-
 <details>
 
 <summary>
@@ -1043,7 +955,6 @@ demandées. Contactez-nous pour obtenir un devis adapté.
 </p>
 
 </details>
-
 
 <details>
 
@@ -1060,9 +971,6 @@ avec le client pendant le projet.
 
 </section>
 
-
-<!-- CONTACT -->
-
 <section id="contact">
 
 <div class="title">
@@ -1077,13 +985,12 @@ Une question ou une idée ? Contactez-nous directement.
 
 </div>
 
-
 <div class="contact">
 
 <div class="contact-buttons">
 
 <a
-href="https://wa.me/242000000000"
+href="https://wa.me/242067279904"
 target="_blank"
 class="btn">
 
@@ -1091,9 +998,8 @@ class="btn">
 
 </a>
 
-
 <a
-href="mailto:lasdine.digital@example.com"
+href="mailto:lasdine14@gmail.com"
 class="btn btn-outline">
 
 📧 E-mail
@@ -1105,9 +1011,6 @@ class="btn btn-outline">
 </div>
 
 </section>
-
-
-<!-- FOOTER -->
 
 <footer>
 
@@ -1121,11 +1024,8 @@ Création de sites web • Congo & International
 
 </footer>
 
-
-<!-- WHATSAPP -->
-
 <a
-href="https://wa.me/242000000000"
+href="https://wa.me/242067279904"
 target="_blank"
 class="whatsapp"
 aria-label="WhatsApp">
@@ -1134,6 +1034,5 @@ aria-label="WhatsApp">
 
 </a>
 
-
 </body>
-  </html>
+</html>
